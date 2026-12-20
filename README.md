@@ -19,7 +19,7 @@
 
 ## 开源协议
 
-本项目采用 [MIT License](LICENSE)。
+本项目采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE）许可证。
 
 ## 安装
 
